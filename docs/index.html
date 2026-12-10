@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flotiq — Plataforma inteligente de gestión de flotas</title>
+  <meta name="description" content="Flotiq centraliza la gestión de vehículos, conductores, mantenimiento preventivo, documentación normativa, combustible y rentabilidad por unidad." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#inicio" aria-label="Flotiq Inicio">
+        <svg class="brand-mark" viewBox="0 0 64 52" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="navBar1" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#f8fafc" />
+              <stop offset="100%" stop-color="#3898ff" />
+            </linearGradient>
+            <linearGradient id="navBar2" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#2563eb" />
+              <stop offset="100%" stop-color="#22d3ee" />
+            </linearGradient>
+          </defs>
+          <path d="M14 4 H60 L54 15 H8 Z" fill="url(#navBar1)" />
+          <path d="M10 20 H49 L43 31 H4 Z" fill="url(#navBar2)" />
+          <path d="M6 36 H34 L28 47 H0 Z" fill="#1d4ed8" />
+        </svg>
+        <span class="brand-text">Flot<span>iq</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#propuesta">Propuesta</a>
+        <a href="#modulos">Módulos</a>
+        <a href="#rentabilidad">Rentabilidad</a>
+        <a href="#sectores">Sectores</a>
+        <a href="#evolucion">Evolución</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar tema"></button>
+        <a class="btn btn-primary btn-sm nav-github-btn" href="https://github.com/navi-flotip" target="_blank" rel="noopener noreferrer">
+          Organización GitHub
+        </a>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span>Plataforma integral de gestión de flotas</div>
+          <h1>Control inteligente para flotas que <span class="accent">nunca se detienen</span></h1>
+          <p class="lead">
+            Flotiq reemplaza hojas de cálculo dispersas por una plataforma centralizada para administrar vehículos, conductores, mantenimiento preventivo, documentación obligatoria, combustible y rentabilidad por unidad.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#modulos">Explorar capacidades</a>
+            <a class="btn" href="https://github.com/navi-flotip" target="_blank" rel="noopener noreferrer">Ver organización navi-flotip</a>
+          </div>
+          <ul class="trust-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+              Operación 100% en la nube
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+              Alertas preventivas
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+              Trazabilidad por vehículo
+            </li>
+          </ul>
+        </div>
+
+        <!-- Interactive Illustrative Preview -->
+        <div class="preview-shell" aria-label="Vista ilustrativa del panel de Flotiq">
+          <div class="preview-topbar">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="preview-tabs" role="tablist" aria-label="Vistas de ejemplo">
+              <button class="preview-tab active" type="button" role="tab" aria-selected="true" data-preview="operacion">Operación</button>
+              <button class="preview-tab" type="button" role="tab" aria-selected="false" data-preview="cumplimiento">Documentos</button>
+              <button class="preview-tab" type="button" role="tab" aria-selected="false" data-preview="rentabilidad">Rentabilidad</button>
+            </div>
+          </div>
+
+          <div class="preview-body">
+            <!-- Panel 1: Operación -->
+            <div class="preview-panel active" data-panel="operacion">
+              <div class="kpi-row">
+                <div class="kpi-box">
+                  <small>Disponibilidad</small>
+                  <strong class="ok">Activa</strong>
+                </div>
+                <div class="kpi-box">
+                  <small>Preoperacionales</small>
+                  <strong class="info">Al día</strong>
+                </div>
+                <div class="kpi-box">
+                  <small>Alertas abiertas</small>
+                  <strong class="warn">Priorizadas</strong>
+                </div>
+              </div>
+              <div class="preview-split">
+                <div class="preview-card">
+                  <div class="preview-card-title">
+                    <span>Asignaciones del día</span>
+                    <span class="badge badge-info">Ejemplo</span>
+                  </div>
+                  <div class="mini-list">
+                    <div class="mini-row">
+                      <span>Unidad A-01 · Carga</span>
+                      <span class="badge badge-ok">En ruta</span>
+                    </div>
+                    <div class="mini-row">
+                      <span>Unidad B-14 · Especial</span>
+                      <span class="badge badge-ok">Disponible</span>
+                    </div>
+                    <div class="mini-row">
+                      <span>Unidad C-08 · Distribución</span>
+                      <span class="badge badge-warn">Taller prev.</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="preview-card">
+                  <div class="preview-card-title"><span>Estado de flota</span></div>
+                  <div class="donut-wrap">
+                    <div class="donut" aria-hidden="true"></div>
+                    <div class="legend">
+                      <div><span><i style="background:var(--green)"></i>Operando</span><span>64%</span></div>
+                      <div><span><i style="background:var(--blue-bright)"></i>Disponible</span><span>20%</span></div>
+                      <div><span><i style="background:var(--amber)"></i>Preventivo</span><span>10%</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Cumplimiento y Mantenimiento -->
+            <div class="preview-panel" data-panel="cumplimiento">
+              <div class="kpi-row">
+                <div class="kpi-box">
+                  <small>SOAT y Pólizas</small>
+                  <strong class="ok">Monitoreado</strong>
+                </div>
+                <div class="kpi-box">
+                  <small>Tecnomecánica</small>
+                  <strong class="warn">Aviso 15d</strong>
+                </div>
+                <div class="kpi-box">
+                  <small>Plan Preventivo</small>
+                  <strong class="info">Por km / fecha</strong>
+                </div>
+              </div>
+              <div class="preview-card">
+                <div class="preview-card-title">
+                  <span>Control documental y alertas tempranas</span>
+                  <span class="badge badge-warn">Preventivo</span>
+                </div>
+                <div class="mini-list">
+                  <div class="mini-row">
+                    <span>Vigencia SOAT · Unidad B-14</span>
+                    <span class="badge badge-ok">Vigente</span>
+                  </div>
+                  <div class="mini-row">
+                    <span>Revisión técnico-mecánica · Unidad A-01</span>
+                    <span class="badge badge-warn">Próximo vencimiento</span>
+                  </div>
+                  <div class="mini-row">
+                    <span>Cambio de aceite · 10.000 km</span>
+                    <span class="badge badge-info">Programado</span>
+                  </div>
+                  <div class="mini-row">
+                    <span>Verificación documental FUEC</span>
+                    <span class="badge badge-ok">Habilitado</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Rentabilidad -->
+            <div class="preview-panel" data-panel="rentabilidad">
+              <div class="kpi-row">
+                <div class="kpi-box">
+                  <small>Indicador eje</small>
+                  <strong class="ok">Por placa</strong>
+                </div>
+                <div class="kpi-box">
+                  <small>Combustible</small>
+                  <strong class="info">Teórico vs. real</strong>
+                </div>
+                <div class="kpi-box">
+                  <small>Repuestos</small>
+                  <strong class="warn">Valorizado</strong>
+                </div>
+              </div>
+              <div class="preview-card">
+                <div class="preview-card-title">
+                  <span>Participación de costos operativos (ilustrativo)</span>
+                  <span class="badge badge-info">Pareto</span>
+                </div>
+                <div class="bar-group">
+                  <div class="bar-item">
+                    <small><span>Operación y conducción</span><strong>42%</strong></small>
+                    <div class="bar-track"><div class="bar-fill" style="width: 42%"></div></div>
+                  </div>
+                  <div class="bar-item">
+                    <small><span>Combustible</span><strong>31%</strong></small>
+                    <div class="bar-track"><div class="bar-fill amber" style="width: 31%"></div></div>
+                  </div>
+                  <div class="bar-item">
+                    <small><span>Mantenimiento y repuestos</span><strong>18%</strong></small>
+                    <div class="bar-track"><div class="bar-fill" style="width: 18%"></div></div>
+                  </div>
+                  <div class="bar-item">
+                    <small><span>Margen operativo estimado</span><strong>Positivo</strong></small>
+                    <div class="bar-track"><div class="bar-fill green" style="width: 72%"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-caption">
+            <span>Vista ilustrativa del concepto de plataforma</span>
+            <span>Datos de demostración</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Propuesta de valor -->
+    <section class="section section-alt" id="propuesta">
+      <div class="container">
+        <div class="section-head center">
+          <div class="eyebrow">Propuesta de valor</div>
+          <h2>Todo lo esencial de tu operación, <span class="accent">en un solo lugar</span></h2>
+          <p>
+            Cuando la información de vehículos, documentos, repuestos y rutas está fragmentada, se pierde tiempo y dinero. Flotiq conecta cada evento operativo con el resultado financiero de tu flota.
+          </p>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 3" /></svg>
+            </div>
+            <h3>Decisiones anticipadas</h3>
+            <p>Alertas automáticas antes de vencimientos, mantenimientos críticos o desviaciones anómalas de combustible.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18" /><path d="m19 9-5 5-4-4-3 3" /></svg>
+            </div>
+            <h3>Rentabilidad por unidad</h3>
+            <p>Visualiza ingresos y costos asociados a cada vehículo para identificar dónde se genera valor y dónde existen fugas.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" /><path d="m9 12 2 2 4-4" /></svg>
+            </div>
+            <h3>Cumplimiento al día</h3>
+            <p>Centraliza vigencias de SOAT, tecnomecánica, pólizas, licencias y requisitos de transporte especial para evitar sanciones.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /></svg>
+            </div>
+            <h3>Menos digitación</h3>
+            <p>Catálogos maestros preconfigurados para que supervisores y conductores registren datos en segundos y sin errores repetidos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulos -->
+    <section class="section" id="modulos">
+      <div class="container">
+        <div class="section-head center">
+          <div class="eyebrow">Capacidades modulares</div>
+          <h2>Módulos diseñados para <span class="accent">crecer contigo</span></h2>
+          <p>
+            Cada bloque responde a una necesidad real del transporte terrestre y se integra progresivamente en una visión unificada de la flota.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar módulos por categoría">
+          <button class="filter-btn active" type="button" data-filter="all">Todos</button>
+          <button class="filter-btn" type="button" data-filter="operacion">Operación</button>
+          <button class="filter-btn" type="button" data-filter="mantenimiento">Mantenimiento</button>
+          <button class="filter-btn" type="button" data-filter="cumplimiento">Cumplimiento</button>
+          <button class="filter-btn" type="button" data-filter="analitica">Analítica</button>
+        </div>
+
+        <div class="grid grid-4" id="modulesGrid">
+          <article class="card module-card" data-category="operacion">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3a1 1 0 0 1-1-1V9l3-5h10l3 5v7a1 1 0 0 1-1 1h-2" /><circle cx="7.5" cy="17.5" r="2.5" /><circle cx="16.5" cy="17.5" r="2.5" /></svg>
+            </div>
+            <h3>Vehículos y disponibilidad</h3>
+            <p>Hoja de vida completa, ficha técnica con rendimiento teórico, estado operativo y disponibilidad diaria por placa.</p>
+            <span class="module-tag">Operación</span>
+          </article>
+
+          <article class="card module-card" data-category="operacion">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
+            </div>
+            <h3>Conductores y asignaciones</h3>
+            <p>Expedientes con acceso controlado, asignación diaria de vehículos, historial de turnos y alertas de seguimiento operativo.</p>
+            <span class="module-tag">Operación</span>
+          </article>
+
+          <article class="card module-card" data-category="mantenimiento">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z" /></svg>
+            </div>
+            <h3>Mantenimiento preventivo</h3>
+            <p>Programación por kilometraje o días, órdenes de trabajo, historial técnico y presupuesto de reparaciones mayores.</p>
+            <span class="module-tag">Mantenimiento</span>
+          </article>
+
+          <article class="card module-card" data-category="mantenimiento">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" /><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12" /></svg>
+            </div>
+            <h3>Inventario valorizado</h3>
+            <p>Catálogo de repuestos, bodegas virtuales y trazabilidad económica de cada entrada, salida o consumo asignado a un vehículo.</p>
+            <span class="module-tag">Mantenimiento</span>
+          </article>
+
+          <article class="card module-card" data-category="cumplimiento">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><path d="M14 2v6h6M9 15l2 2 4-4" /></svg>
+            </div>
+            <h3>Documentación y FUEC</h3>
+            <p>Gestión de SOAT, revisión técnico-mecánica, pólizas y validaciones previas para extractos de contrato en transporte especial.</p>
+            <span class="module-tag">Cumplimiento</span>
+          </article>
+
+          <article class="card module-card" data-category="cumplimiento">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" /><path d="M12 9v4M12 17h.01" /></svg>
+            </div>
+            <h3>Preoperacionales e incidencias</h3>
+            <p>Listas de chequeo antes de salir a ruta, bloqueo preventivo ante fallas críticas y reporte de novedades con seguimiento.</p>
+            <span class="module-tag">Cumplimiento</span>
+          </article>
+
+          <article class="card module-card" data-category="analitica">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v5H3zM10 9h4v12h-4zM18 4h3v17h-3z" /></svg>
+            </div>
+            <h3>Combustible y rentabilidad</h3>
+            <p>Cruce de kilometraje vs. combustible cargado, cálculo de margen operativo estimado y análisis Pareto de costos e ingresos.</p>
+            <span class="module-tag">Analítica</span>
+          </article>
+
+          <article class="card module-card" data-category="analitica">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
+            </div>
+            <h3>Roles, permisos y auditoría</h3>
+            <p>Control de acceso por perfil operativo o administrativo, bitácora auditable de cambios y respaldo de información.</p>
+            <span class="module-tag">Analítica</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rentabilidad Spotlight -->
+    <section class="section section-alt" id="rentabilidad">
+      <div class="container spotlight">
+        <div>
+          <div class="eyebrow">Enfoque de negocio</div>
+          <h2>No gestiones tu empresa mirando <span class="accent">solo el retrovisor</span></h2>
+          <p class="lead" style="margin-bottom: 12px;">
+            En transporte, un vehículo puede mantenerse en movimiento todos los días y aun así perder dinero por sobrecostos silenciosos en combustible, repuestos o mantenimientos repetitivos.
+          </p>
+          <p style="color: var(--muted); margin: 0;">
+            Flotiq estructura la operación alrededor de la trazabilidad económica por vehículo para detectar desviaciones a tiempo y convertir los datos históricos en alertas accionables.
+          </p>
+          <ul class="bullet-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+              <span><strong>Rendimiento teórico vs. real:</strong> detecta caídas inusuales en km/galón para investigar fallas mecánicas o fugas.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+              <span><strong>Costos valorizados desde el origen:</strong> cada repuesto o servicio queda asociado a su vehículo y periodo.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+              <span><strong>Visibilidad separada por rol:</strong> operaciones ve novedades diarias; dirección y contabilidad ven impacto financiero.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="formula-card">
+          <div class="eyebrow">Ecuación central de Flotiq</div>
+          <h3>Trazabilidad económica por vehículo</h3>
+          <div class="formula-box">
+            Rentabilidad estimada = <span>Ingresos del vehículo</span> − (Combustible + Repuestos + Mantenimiento + Operación)
+          </div>
+          <div class="bar-group">
+            <div class="bar-item">
+              <small><span>1. Control de gastos de conducción y asignación</span><strong>Prorrateo diario</strong></small>
+              <div class="bar-track"><div class="bar-fill" style="width: 84%"></div></div>
+            </div>
+            <div class="bar-item">
+              <small><span>2. Monitoreo de consumo de combustible</span><strong>Alertas de desvío</strong></small>
+              <div class="bar-track"><div class="bar-fill amber" style="width: 70%"></div></div>
+            </div>
+            <div class="bar-item">
+              <small><span>3. Mantenimiento preventivo y repuestos</span><strong>Presupuesto vs. real</strong></small>
+              <div class="bar-track"><div class="bar-fill green" style="width: 62%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <div class="eyebrow">Flujo operativo</div>
+          <h2>Cuatro pasos hacia una <span class="accent">flota ordenada</span></h2>
+          <p>Pensado para adoptarse de forma progresiva sin frenar la operación diaria.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="card step-card">
+            <div class="step-num">01</div>
+            <h3>Configura catálogos</h3>
+            <p>Carga tipos de vehículo, proveedores, repuestos y roles para estandarizar el registro desde el inicio.</p>
+          </article>
+          <article class="card step-card">
+            <div class="step-num">02</div>
+            <h3>Registra flota y vigencias</h3>
+            <p>Crea la hoja de vida de cada vehículo y conductor junto con sus documentos y fechas de vencimiento.</p>
+          </article>
+          <article class="card step-card">
+            <div class="step-num">03</div>
+            <h3>Controla el día a día</h3>
+            <p>Asigna unidades, valida preoperacionales y registra cargas de combustible, novedades y mantenimientos.</p>
+          </article>
+          <article class="card step-card">
+            <div class="step-num">04</div>
+            <h3>Actúa con indicadores</h3>
+            <p>Recibe alertas tempranas y consulta reportes de costos, consumo y rentabilidad por periodo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sectores y Roles -->
+    <section class="section section-alt" id="sectores">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Sectores y equipos</div>
+          <h2>Adaptable a distintos <span class="accent">modelos de transporte</span></h2>
+          <p>Diseñada para empresas de carga, pasajeros, distribución urbana y flotas corporativas que necesitan rigor operativo.</p>
+        </div>
+
+        <div class="grid grid-4" style="margin-bottom: 44px;">
+          <article class="card">
+            <h3>Transporte de carga</h3>
+            <p>Control de camiones y tractocamiones, rendimiento de combustible, repuestos y rentabilidad por viaje o periodo.</p>
+          </article>
+          <article class="card">
+            <h3>Transporte especial y pasajeros</h3>
+            <p>Control documental estricto (SOAT, pólizas, tecnomecánica, FUEC), asignaciones diarias y seguridad operativa.</p>
+          </article>
+          <article class="card">
+            <h3>Distribución y última milla</h3>
+            <p>Disponibilidad diaria de flota, preoperacionales rápidos y seguimiento ágil de novedades en ruta.</p>
+          </article>
+          <article class="card">
+            <h3>Flotas corporativas</h3>
+            <p>Centralización del mantenimiento preventivo, control de gastos y trazabilidad histórica de activos propios.</p>
+          </article>
+        </div>
+
+        <div class="card">
+          <div class="eyebrow">Experiencia por rol</div>
+          <h3 style="font-size: 1.3rem; margin-bottom: 16px;">Cada equipo ve exactamente lo que necesita</h3>
+          <div class="role-tabs" role="tablist" aria-label="Roles de usuario">
+            <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-role="direccion">Dirección</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-role="operaciones">Operaciones</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-role="mantenimiento">Mantenimiento</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-role="conductores">Conductores</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-role="contabilidad">Contabilidad</button>
+          </div>
+
+          <div class="role-panel active" data-role-panel="direccion">
+            <div>
+              <h3>Visión gerencial y financiera</h3>
+              <p>Consulta la rentabilidad estimada por vehículo, identifica qué rubros concentran el mayor gasto mediante análisis Pareto y toma decisiones respaldadas por datos consolidados.</p>
+            </div>
+            <div class="role-highlights">
+              <div class="role-highlight"><strong>Rentabilidad por periodo</strong>Comparativa de ingresos y costos por día, mes y vehículo.</div>
+              <div class="role-highlight"><strong>Detección de fugas</strong>Alertas sobre consumos anómalos y desviaciones de presupuesto.</div>
+            </div>
+          </div>
+
+          <div class="role-panel" data-role-panel="operaciones">
+            <div>
+              <h3>Supervisión ágil de la operación diaria</h3>
+              <p>Administra disponibilidad de vehículos, asigna conductores sin conflictos, revisa listas preoperacionales y atiende alertas de vencimientos o novedades en ruta.</p>
+            </div>
+            <div class="role-highlights">
+              <div class="role-highlight"><strong>Tablero de asignaciones</strong>Control claro de qué conductor opera cada unidad cada día.</div>
+              <div class="role-highlight"><strong>Control preventivo</strong>Bloqueo de salida ante fallas críticas o documentos vencidos.</div>
+            </div>
+          </div>
+
+          <div class="role-panel" data-role-panel="mantenimiento">
+            <div>
+              <h3>Gestión técnica sin sobresaltos</h3>
+              <p>Programa intervenciones por kilometraje o fecha, controla órdenes de taller, registra repuestos valorizados por unidad y sigue proyectos de reparación mayor.</p>
+            </div>
+            <div class="role-highlights">
+              <div class="role-highlight"><strong>Historial vehicular</strong>Cada intervención y repuesto queda en la hoja de vida de la placa.</div>
+              <div class="role-highlight"><strong>Alertas anticipadas</strong>Menos mantenimiento correctivo y menos tiempo fuera de servicio.</div>
+            </div>
+          </div>
+
+          <div class="role-panel" data-role-panel="conductores">
+            <div>
+              <h3>Registro rápido y sin fricción</h3>
+              <p>Completa chequeos preoperacionales, reporta fallas o daños en ruta y registra cargas de combustible con formularios simples basados en catálogos precargados.</p>
+            </div>
+            <div class="role-highlights">
+              <div class="role-highlight"><strong>Preoperacional guiado</strong>Listas claras para confirmar condiciones seguras antes de iniciar ruta.</div>
+              <div class="role-highlight"><strong>Reporte de novedades</strong>Notificación rápida de incidentes y solicitudes de mantenimiento.</div>
+            </div>
+          </div>
+
+          <div class="role-panel" data-role-panel="contabilidad">
+            <div>
+              <h3>Trazabilidad monetaria limpia</h3>
+              <p>Accede únicamente a los movimientos con impacto económico —compras, repuestos, servicios de mantenimiento y soportes— sin ruido operativo innecesario.</p>
+            </div>
+            <div class="role-highlights">
+              <div class="role-highlight"><strong>Inventario valorizado</strong>Cada movimiento de almacén registra cantidad y valor económico.</div>
+              <div class="role-highlight"><strong>Control de soportes</strong>Identificación rápida de documentos o facturas pendientes de respaldo.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Evolución -->
+    <section class="section" id="evolucion">
+      <div class="container">
+        <div class="section-head center">
+          <div class="eyebrow">Visión de producto</div>
+          <h2>Evolución por <span class="accent">fases claras</span></h2>
+          <p>Construimos Flotiq de manera ordenada, priorizando el valor operativo inmediato y preparando el camino para integraciones futuras.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card roadmap-phase">
+            <span class="phase-badge">Etapa 1 · Núcleo operativo</span>
+            <h3>Base sólida de flota</h3>
+            <ul class="roadmap-list">
+              <li>Registro de vehículos, ficha técnica y disponibilidad.</li>
+              <li>Control documental y alertas de vencimiento.</li>
+              <li>Conductores, asignaciones y preoperacionales.</li>
+              <li>Mantenimiento preventivo e inventario valorizado.</li>
+            </ul>
+          </article>
+
+          <article class="card roadmap-phase">
+            <span class="phase-badge">Etapa 2 · Inteligencia operativa</span>
+            <h3>Rentabilidad y analítica</h3>
+            <ul class="roadmap-list">
+              <li>Cálculo de rendimiento de combustible teórico vs. real.</li>
+              <li>Rentabilidad estimada por vehículo y periodo.</li>
+              <li>Reportes Pareto de costos e ingresos.</li>
+              <li>Seguimiento de desempeño y control de accesos por rol.</li>
+            </ul>
+          </article>
+
+          <article class="card roadmap-phase">
+            <span class="phase-badge">Etapa 3 · Ecosistema conectado</span>
+            <h3>Integración y expansión</h3>
+            <ul class="roadmap-list">
+              <li>Integración progresiva con plataformas GPS y telemetría.</li>
+              <li>Flujos comerciales y facturación electrónica.</li>
+              <li>Soporte ampliado a procesos logísticos y de almacenamiento.</li>
+              <li>Escalamiento hacia operación multiempresa.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head center">
+          <div class="eyebrow">Preguntas frecuentes</div>
+          <h2>Respuestas <span class="accent">rápidas</span></h2>
+          <p>Información general sobre el alcance público y enfoque de Flotiq.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>¿Qué es Flotiq?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+            </button>
+            <div class="faq-content">
+              Flotiq es una plataforma integral de gestión de flotas enfocada en centralizar operación vehicular, conductores, mantenimiento, documentación normativa, inventario de repuestos, combustible y rentabilidad por unidad.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>¿Contempla documentación normativa de transporte en Colombia?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+            </button>
+            <div class="faq-content">
+              Sí. Incluye seguimiento de vigencias clave como SOAT, revisión técnico-mecánica, pólizas de responsabilidad y licencias, además de validaciones previas para documentos de transporte especial como el FUEC.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>¿Cómo ayuda a controlar combustible y mantenimiento?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+            </button>
+            <div class="faq-content">
+              Registra la ficha técnica con el rendimiento esperado de cada vehículo y lo compara contra las cargas y kilometrajes reales para alertar desviaciones. En mantenimiento, programa avisos por kilometraje o tiempo y valoriza cada repuesto y mano de obra aplicada.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>¿Se puede restringir qué información ve cada miembro del equipo?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+            </button>
+            <div class="faq-content">
+              Sí. La plataforma está diseñada con roles y permisos diferenciados para dirección, operaciones, mantenimiento, conductores, contabilidad y auditoría, protegiendo los datos sensibles y manteniendo bitácora de cambios.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>¿En qué estado se encuentra el proyecto?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+            </button>
+            <div class="faq-content">
+              Flotiq se encuentra en desarrollo activo bajo la organización navi-flotip. Esta página presenta su visión de producto y capacidades funcionales sin exponer detalles internos de infraestructura.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <div class="eyebrow">Organización navi-flotip</div>
+            <h2 style="margin-bottom: 0;">Conoce más sobre el proyecto en GitHub</h2>
+            <p>Sigue el perfil público de la organización para conocer novedades y actualizaciones oficiales de Flotiq.</p>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/navi-flotip" target="_blank" rel="noopener noreferrer">
+            Ir a github.com/navi-flotip
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="#inicio">
+            <svg class="brand-mark" viewBox="0 0 64 52" fill="none" aria-hidden="true">
+              <path d="M14 4 H60 L54 15 H8 Z" fill="#3898ff" />
+              <path d="M10 20 H49 L43 31 H4 Z" fill="#22d3ee" />
+              <path d="M6 36 H34 L28 47 H0 Z" fill="#1d4ed8" />
+            </svg>
+            <span class="brand-text">Flot<span>iq</span></span>
+          </a>
+          <p class="footer-desc">
+            Plataforma inteligente de gestión de flotas enfocada en control operativo, cumplimiento documental y rentabilidad por vehículo.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <a href="#propuesta">Propuesta de valor</a>
+          <a href="#modulos">Módulos</a>
+          <a href="#rentabilidad">Rentabilidad</a>
+          <a href="#sectores">Sectores y roles</a>
+          <a href="#evolucion">Evolución</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Organización</h4>
+          <a href="https://github.com/navi-flotip" target="_blank" rel="noopener noreferrer">GitHub · navi-flotip</a>
+          <a href="#faq">Preguntas frecuentes</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Flotiq · Organización navi-flotip</span>
+        <span>Colombia · Presentación pública de producto</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
