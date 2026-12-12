@@ -1,0 +1,9 @@
+/* Fondo decorativo: parámetros solicitados el 20/11/2026. */
+.fondo-ondas{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.fondo-ondas svg{position:absolute;bottom:-5vh;left:0;width:200%;height:60vh;fill:#8bd3ff;opacity:.18;animation:mover-ondas 15s linear infinite;will-change:transform}
+.header,main,.footer{position:relative;z-index:1}
+.fondo-ondas[data-paused="true"] svg{animation-play-state:paused}
+.wave-toggle{position:fixed;right:18px;bottom:18px;z-index:35;border:1px solid #b8dcff66;border-radius:24px;background:#062344ed;color:#fff;font-size:.875rem;padding:11px 16px;min-height:44px;box-shadow:0 5px 20px #00142b33}
+.wave-toggle:hover{background:#103e6e}
+@keyframes mover-ondas{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.fondo-ondas svg{animation:none;will-change:auto}.wave-toggle{display:none}}
